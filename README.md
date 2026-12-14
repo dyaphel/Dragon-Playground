@@ -6,7 +6,7 @@ Welcome to the Dragon's Playground, a chaotic-magical sanctuary for code that br
 ---
 | Project / Module | Status |
 | :--- | :--- |
-| **[Hermes]** | 🟡 In Progress |
+| **[Hermes]** | 🔴 Stopped  |
 | **[Text-Analyzer]** | 🔴 Stopped |
 
 ---
